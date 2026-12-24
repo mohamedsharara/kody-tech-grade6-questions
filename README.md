@@ -3,7 +3,7 @@
 صفحة تفاعلية لأسئلة مذكرة كودي للصف السادس الابتدائي (الفصل الدراسي الأول)، مبنية من المذكرة نفسها (١٧ صفحة) وملحق الإجابات في آخرها.
 
 **الصفحة:** https://mohamedsharara.github.io/kody-tech-grade6-questions/
-**المذكرة (PDF):** https://mohamedsharara.github.io/kody-hub/files/kody-grade6-notes-term1.pdf
+**منصة شرارة العلم:** https://sharara-platform.up.railway.app
 
 ## المحتوى
 - ٤٢ سؤال اختيار من متعدد (٤ بدائل لكل سؤال).
